@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+body{
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     height: 100vh;
+     background-color: #302a2a;
+     color: white;
+}
+
+.container{
+     display: flex;
+     width:50%;
+     border:1px solid;
+     border-radius:12px;
+     flex-direction: column;
+     gap:2rem;
+     padding:4rem 5rem;
+     background-color: #574848;
+}
+.header{
+     display: flex;
+     align-items: center;
+}
+.header h1{
+     font-size:2.2rem;
+}
+.header img{
+     width:62px;
+}
+
+.info{
+     font-size:1.3rem;
+}
+
+.field-div{
+     display: flex;
+     gap:15px;
+}
+#search{
+     font-size:14px;
+     padding: 20px 25px;
+     border:none;
+     border-radius: 8px;
+}
+#input-field{
+     width:300px;
+     font-size:14px;
+     border:none;
+     border-radius:12px;
+     padding:18px;
+}
+.solved{
+    border:1px solid white;
+     display: flex;
+     gap:13px;
+}
+.inner{
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     gap:10px;
+}
+.inner p{
+    font-size:1.2rem;
+}
+.solve{
+     height:120px;
+     width:120px;
+     font-size:1.2rem;
+     border:3px solid rgb(14, 220, 41);
+     border-radius:50%;
+     display: flex;
+     background: conic-gradient(rgb(2, 166, 2) 0%,rgb(37, 70, 32) 0%);
+     color:#fff;
+     justify-content: center;
+     align-items: center;
+}
