@@ -47,6 +47,7 @@ body{
      padding: 20px 25px;
      border:none;
      border-radius: 8px;
+     cursor: pointer;
 }
 #input-field{
      width:300px;
@@ -56,7 +57,7 @@ body{
      padding:18px;
 }
 .solved{
-    border:1px solid white;
+    /* border:1px solid white; */
      display: flex;
      gap:13px;
 }
@@ -76,7 +77,8 @@ body{
      border:3px solid rgb(14, 220, 41);
      border-radius:50%;
      display: flex;
-     background: conic-gradient(rgb(2, 166, 2) 0%,rgb(37, 70, 32) 0%);
+     background: conic-gradient(rgb(2, 166, 2) var(--progress-degree,0%),
+     rgb(37, 70, 32) 0%);
      color:#fff;
      justify-content: center;
      align-items: center;
